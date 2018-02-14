@@ -17,4 +17,5 @@ Elpy is a simple Lineage 2 bot prototype, written in python 3.
 5. Run run.py, activate game window and go drink your tea.
 
 NOTE: Bot operates in !ACTIVE! window.
+
 NOTE: Bot logic is contained in stand_alone_mode() and assist_mode() functions, second window logic in window() function. And logic configured for my test characters.
